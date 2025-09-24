@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "Positive Notes",
+    "version": "1.0",
+    "description": "Simple uplifting notes twice per week — no data, no tracking.",
+    "background": {
+      "service_worker": "background.js"
+    },
+    "permissions": ["alarms", "notifications"],
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": "sticky.png"
+    },
+    "icons": {
+      "16": "sticky.png",
+      "48": "sticky.png",
+      "128": "sticky.png"
+    }
+  }
+  

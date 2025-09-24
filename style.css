@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: #fffdf5;
+    font-family: "Comic Sans MS", "Caveat", cursive;
+    text-align: center;
+  }
+  
+  #note-box {
+    border: 2px dashed #aaa;
+    border-radius: 12px;
+    padding: 20px;
+    background: #ffff88; /* sticky note yellow */
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.2);
+    min-width: 200px;
+  }
+  
+  #note-text {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  

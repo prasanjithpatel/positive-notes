@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sticky Note</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: #fffacd;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      font-size: 20px;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div id="note">Loading...</div>
+  <script>
+    chrome.storage.local.get("currentNote", (data) => {
+      document.getElementById("note").textContent = data.currentNote || "No note today!";
+    });
+  </script>
+</body>
+</html>
